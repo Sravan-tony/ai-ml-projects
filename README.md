@@ -1,12 +1,21 @@
-# AI & Machine Learning Projects
+<!-- ironman-theme -->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B0000,50:8B0000,100:C62828&height=120&section=header" width="100%" alt="" />
+
+<img src="https://raw.githubusercontent.com/Sravan-tony/Sravan-tony/main/assets/arc-reactor.svg" width="80" alt="Arc reactor" />
+
+<h1>AI & Machine Learning Projects</h1>
 
 26 projects across computer vision, deep learning, classic ML, NLP and reinforcement learning.
+
+</div>
 
 **Skills:** Python · OpenCV · TensorFlow/Keras · scikit-learn · YOLOv8 · MediaPipe · NLTK · Transformers · TFLite
 
 **Flagship versions** (with demos and write-ups): [driver-drowsiness-detection](https://github.com/Sravan-tony/driver-drowsiness-detection), [face-recognition-attendance](https://github.com/Sravan-tony/face-recognition-attendance), [smart-energy-meter-ml](https://github.com/Sravan-tony/smart-energy-meter-ml), [vehicle-counting-yolov8](https://github.com/Sravan-tony/vehicle-counting-yolov8)
 
-## Projects
+## The armory · Projects
 
 Levels: Basic → Intermediate → Advanced. Each folder has its own README.
 
@@ -43,3 +52,9 @@ Datasets aren't committed; each project README says where to get them.
 
 ## License
 MIT
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C62828,50:8B0000,100:2B0000&height=80&section=footer" width="100%" alt="" />
+
+</div>
